@@ -2568,3 +2568,38 @@ footer .copyright {
     font-size: 10px;
   }
 }
+
+
+/* PREMIUM REDESIGN — SDS MUHAMMADIYAH DURI */
+:root{--green:#087443;--dark:#092d3d;--deep:#061d2b;--light:#edf6f0;--gold:#d8b15b;--text:#243744;--muted:#74828b;--border:#e4e9ec;--shadow:0 18px 48px rgba(7,32,48,.12)}
+body{color:var(--text);background:#fff}
+.topbar{background:rgba(6,29,43,.97);color:#fff;box-shadow:0 8px 28px rgba(4,24,36,.14)}
+.brand strong,.desktop-nav a{color:#fff}.brand span{color:#c3d0d5}.brand-mark{background:#fff;border:2px solid rgba(216,177,91,.75)}
+.desktop-nav a:hover{color:var(--gold)}.search{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.25)}.search::placeholder{color:#d3dce0}
+.admin-link{background:var(--gold);color:#172d37;border-radius:4px}.mobile-menu{color:#fff}
+.hero{min-height:650px;grid-template-columns:minmax(0,1fr);padding:90px 7% 115px;background:radial-gradient(circle at 82% 20%,rgba(18,116,91,.45),transparent 34%),linear-gradient(115deg,#061d2b,#092d3d 55%,#0b4d43)}
+.hero-copy{max-width:690px}.hero .eyebrow{color:var(--gold)}
+.hero h1{max-width:700px;font-size:clamp(42px,6.2vw,82px);line-height:1.04;letter-spacing:-1.8px}
+.hero h1 b{color:#f0d38f}.hero-copy p{max-width:540px;color:#d8e3e6}
+.hero-photo{position:absolute;inset:0 0 0 38%;z-index:0;width:auto;height:auto;margin:0;border:0;border-radius:0;background-color:transparent;opacity:.92}
+.hero-photo:before{background:linear-gradient(90deg,#061d2b 0%,rgba(6,29,43,.72) 24%,rgba(6,29,43,.08) 72%),linear-gradient(0deg,rgba(6,29,43,.72),transparent 45%)}
+.hero-photo.has-photo{padding:0;justify-content:center}.hero-photo .hero-emblem{display:none}
+.hero-photo>span{bottom:34px;right:7%;color:rgba(255,255,255,.85);letter-spacing:3px}
+.hero-bottom{z-index:3;bottom:20px;left:5%;width:90%;justify-content:space-around;gap:18px;flex-wrap:wrap;padding:17px 22px;border:1px solid rgba(255,255,255,.3);border-radius:14px;background:rgba(7,31,45,.62);backdrop-filter:blur(16px);box-shadow:0 12px 35px rgba(0,0,0,.18)}
+.hero-bottom span{color:#e8eff1}.hero-bottom b{color:#f0d38f}
+.stat-strip{padding:34px 8%;background:#fff}.stat-strip strong{color:var(--green);font-family:'Playfair Display',serif;font-size:30px}
+.quick-section,.content-grid,.grad-section{background:#f4f7f6}
+.quick-links a,.info-card,.news-card,.panel{border-radius:6px;box-shadow:0 10px 30px rgba(7,32,48,.045)}
+.quick-links a:hover,.info-card:hover{box-shadow:var(--shadow)}
+.feature-photo{border-radius:5px;box-shadow:18px 18px 0 rgba(216,177,91,.18)}
+.info-card-body h3,.news-body h3,.agenda-item b{color:#092d3d}
+.ppdb-card{border-radius:6px;background:linear-gradient(135deg,#092d3d,#087443);box-shadow:0 16px 36px rgba(7,52,52,.16)}
+.gallery-item{border-radius:5px}footer{background:#061d2b}footer a{color:#f0d38f}
+@media(max-width:760px){
+ .topbar{background:#061d2b}body.menu-open .desktop-nav{background:#092d3d}body.menu-open .desktop-nav a{color:#fff}
+ .hero{min-height:680px;padding:64px 6% 125px;align-content:start}
+ .hero-photo{inset:0;opacity:.42}
+ .hero-photo:before{background:linear-gradient(90deg,rgba(6,29,43,.88),rgba(6,29,43,.45)),linear-gradient(0deg,#061d2b,transparent 65%)}
+ .hero h1{font-size:clamp(39px,11vw,58px)}.hero-bottom{left:5%;width:90%;bottom:14px;padding:13px 10px;gap:10px 18px}
+ .hero-bottom span{font-size:9px}.hero-photo>span{display:none}.feature-photo{min-height:280px}
+}
