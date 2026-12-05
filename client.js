@@ -5,7 +5,7 @@
 ========================================== */
 
 // Nanti dihubungkan dengan API Apps Script
-const API_URL ="/.netlify/functions/api";";
+const API_URL = "/.netlify/functions/api";
 
 const esc = value =>
   String(value == null ? "" : value).replace(/[&<>"']/g, c => ({
